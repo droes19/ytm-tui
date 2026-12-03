@@ -1,0 +1,16 @@
+{
+  "name": "ytm-tui",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.9.12"
+  },
+  "license": "MIT"
+}
